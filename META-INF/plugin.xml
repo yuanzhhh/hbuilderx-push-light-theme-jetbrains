@@ -1,0 +1,22 @@
+<idea-plugin>
+    <id>HbuilderXPushLightTheme</id>
+    <name>HBuilderX Push Light Theme</name>
+    <version>0.1.0</version>
+    <vendor email="9876819+yuanzhhh@users.noreply.github.com" url="https://github.com/yuanzhhh/hbuilderx-push-light-theme-jetbrains">yuanzhhh</vendor>
+
+    <description><![CDATA[
+      A JetBrains light theme aligned to the VSCode HBuilderX Push Light palette.
+    ]]></description>
+
+    <change-notes><![CDATA[
+      Initial open-source release.
+    ]]>
+    </change-notes>
+
+    <idea-version since-build="173.0"/>
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="codex.HbuilderXPushLightTheme" path="/theme/HbuilderXPushLightTheme.theme.json"/>
+    </extensions>
+</idea-plugin>
